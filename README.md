@@ -82,9 +82,9 @@ DB_PASSWORD=tu_password
 4. Pégalas en tu `.env`:
 
 ```env
-STRIPE_KEY=pk_test_xxxxxxxxxxxxxxxxxxxxxxxx
-STRIPE_SECRET=sk_test_xxxxxxxxxxxxxxxxxxxxxxxx
-STRIPE_WEBHOOK_SECRET=whsec_xxxxxxxxxxxxxxxxxxxxxxxx
+STRIPE_KEY=
+STRIPE_SECRET=
+STRIPE_WEBHOOK_SECRET=
 STRIPE_CURRENCY=usd
 ```
 
@@ -289,5 +289,4 @@ tests/Feature/             -> Pruebas de integración del flujo de compra
 
 ## Licencia
 
-Proyecto desarrollado con fines académicos (Universidad Cristiana de las
-Asambleas de Dios — UCAD). Distribuido bajo licencia MIT.
+Proyecto desarrollado con fines académicos (Kodigo). Distribuido bajo licencia MIT.
